@@ -1,0 +1,60 @@
+/* estilos para o botão personalizado */
+.meu-botao {
+    padding: 0.5rem 1rem;
+    background-color: rgb(0, 123, 255); /* azul padrão em RGB */
+    color: rgb(255, 255, 255); /* texto branco */
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    animation: troca-cor 3s infinite alternate;
+}
+/* espaço entre botões que aparecem lado a lado */
+.meu-botao + .meu-botao {
+    margin-left: 0.5rem;
+}
+
+/* layout do contador com botões agrupados */
+.contador-container {
+    display: flex;
+    align-items: center;
+}
+
+.contador-valor {
+    margin: 0 0.75rem;
+    min-width: 2rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* botão de reset tem margens especiais */
+.meu-botao.reset {
+    margin-left: 1rem;
+    background-color: rgb(220, 53, 69); /* vermelho */
+}
+
+.meu-botao.reset:hover {
+    background-color: rgb(200, 45, 60);
+}
+.meu-botao:hover {
+    background-color: rgb(0, 86, 179); /* versão mais escura para hover */
+}
+
+/* animação que faz o botão oscilar entre cores */
+@keyframes troca-cor {
+    0% {
+        background-color: rgb(0, 123, 255);
+    }
+    25% {
+        background-color: rgb(255, 0, 123);
+    }
+    50% {
+        background-color: rgb(123, 255, 0);
+    }
+    75% {
+        background-color: rgb(0, 255, 123);
+    }
+    100% {
+        background-color: rgb(123, 0, 255);
+    }
+}
